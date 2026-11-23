@@ -17,12 +17,14 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
 
       - name: Install python
-        uses: actions/setup-python@v3
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.9"
+          # ubuntu-latest is Ubuntu 26.04. Python 3.9 is only published
+          # for 22.04 and 24.04, so setup-python cannot install it there.
+          python-version: "3.12"
 
       - name: Format the code
         uses: psf/black@stable
