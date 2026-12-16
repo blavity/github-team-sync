@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: github-team-sync
+  description: "Sync GitHub teams to groups in Active Directory, LDAP, Okta, OneLogin or AzureAD when using any authentication method for GitHub. "
+  annotations:
+    github.com/project-slug: blavity/github-team-sync
+spec:
+  type: infra
+  lifecycle: production
+  owner: engineering
